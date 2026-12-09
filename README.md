@@ -99,7 +99,7 @@ Bu yazılım "olduğu gibi" sunulur. Besin değerleri yaklaşıktır; tarif, pi�
 - Tek dosya: HTML, CSS, JavaScript; kütüphane veya derleme adımı yok
 - Çevrimdışı çalışır
 - Veri anahtarı: `maraton-v1` (localStorage; uygulama adı değişse de mevcut veriler korunsun diye aynı bırakıldı). Önceki sürüm verileri ilk açılışta otomatik olarak taşınır.
-- Sürüm: 7.5 (uygulama adı Metabolizma oldu; sabit başlık ve sekme seçici, yalnızca içerik kayar; bento ana sayfa; Rehber: tahlile göre beslenme önerileri, açıklamalı ve porsiyonlu besin listeleri, sağlıklı alternatifler, örnek günlük plan; resmi başlık dili)
+- Sürüm: 7.6 (ana ekrandan açılınca başlıkların durum çubuğu altında kalması düzeltildi; uygulama adı Metabolizma oldu; sabit başlık ve sekme seçici, yalnızca içerik kayar; bento ana sayfa; Rehber: tahlile göre beslenme önerileri, açıklamalı ve porsiyonlu besin listeleri, sağlıklı alternatifler, örnek günlük plan; resmi başlık dili)
 
 ## Lisans
 
